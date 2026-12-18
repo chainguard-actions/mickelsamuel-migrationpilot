@@ -4,13 +4,18 @@
   "version": "v1.6.2",
   "commit_sha": "ee66aff8a583ac3f82aa275546d1cc6deb35772c",
   "url": "https://github.com/mickelsamuel/migrationpilot",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
   "harden_agent_version": "2",
   "node_artifact": {
-    "gcs_uri": "gs://prod-actions-node-artifacts/node-artifacts/mickelsamuel/migrationpilot/v1.6.2/sha256-cfce7866d4acc3ce36e01d1d5ce2b6b441dc4e8e37f4de230ecb6dd90356f119.tar.gz",
-    "sha256": "cfce7866d4acc3ce36e01d1d5ce2b6b441dc4e8e37f4de230ecb6dd90356f119",
-    "size_bytes": 2312812
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/mickelsamuel/migrationpilot/v1.6.2/sha256-f6681c1b663962c45a1c0797f4b11e13505bd0717f8cce085dab5f153ea9582e.tar.gz",
+    "sha256": "f6681c1b663962c45a1c0797f4b11e13505bd0717f8cce085dab5f153ea9582e",
+    "size_bytes": 2312813
+  },
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/mickelsamuel/migrationpilot/v1.6.2/sha256-8315548a6db80ed0a134a49428ab5c1fb4805d14f166f03cb87327ce3430d265.tar.gz",
+    "sha256": "8315548a6db80ed0a134a49428ab5c1fb4805d14f166f03cb87327ce3430d265",
+    "size_bytes": 1642934
   }
 }
